@@ -1,0 +1,4 @@
+# Files too large for Git hosting (see README)
+StreamingAssets/video/
+Build/*.data
+*.bak
